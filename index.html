@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>my-react-app</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+
+      /* Kiểu chung cho các dòng chữ */
+      h2,
+      h3 {
+        width: fit-content; /* Chỉ đổi màu khi di chuột đúng vào chữ */
+        cursor: pointer; /* Đổi con trỏ thành hình bàn tay */
+        transition: all 0.3s ease; /* Hiệu ứng chuyển màu mượt mà */
+        padding: 4px 10px;
+        border-radius: 6px;
+      }
+      h3 {
+        animation:
+          chayQuaLai 3s ease-in-out infinite alternate,
+          doiMau 4s linear infinite;
+      }
+      .h3 {
+        color: #d9534f;
+      }
+      .lop {
+        color: #04dc16;
+      }
+      .nganh {
+        color: #0275d8;
+      }
+      .monhoc {
+        color: #f0ad4e;
+      }
+      .giangvien {
+        color: #6f42c1;
+      }
+      h2:hover {
+        color: #ffffff; /* Chữ đổi sang màu trắng */
+        background-color: #ff0000; /* Hiện nền tối nổi bật */
+        transform: translateX(8px); /* Trượt nhẹ sang phải */
+      }
+      h3:hover {
+        animation-play-state: paused;
+        background-color: #222;
+      }
+      /* Định nghĩa chuyển động qua lại */
+      @keyframes chayQuaLai {
+        from {
+          transform: translateX(0);
+        }
+        to {
+          transform: translateX(150px); /* Khoảng cách chạy sang phải */
+        }
+      }
+
+      /* Định nghĩa chu kỳ đổi màu */
+      @keyframes doiMau {
+        0% {
+          color: #d9534f;
+        } /* Đỏ */
+        25% {
+          color: #f0ad4e;
+        } /* Cam */
+        50% {
+          color: #5cb85c;
+        } /* Xanh lá */
+        75% {
+          color: #0275d8;
+        } /* Xanh dương */
+        100% {
+          color: #d9534f;
+        } /* Quay về Đỏ */
+      }
+
+      /* Màu mặc định cho các dòng h3 */
+      .lop {
+        color: #0275d8;
+      }
+      .nganh {
+        color: #5cb85c;
+      }
+      .monhoc {
+        color: #f0ad4e;
+      }
+      .giangvien {
+        color: #6f42c1;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <h2 class="h2">18 - Nguyễn Văn Nhơn</h2>
+    <h3 class="lop">Lớp: CD25CT.N3</h3>
+    <h3 class="nganh">Chuyên ngành: Công nghệ thông tin</h3>
+    <h3 class="monhoc">Môn học: Ứng dụng Web</h3>
+    <h3 class="giangvien">Giảng viên: Trần Thế Bảy</h3>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
